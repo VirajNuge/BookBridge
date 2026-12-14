@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* ===== Custom Theme ===== */
+@theme {
+  --color-purple: #6D28D9;
+  --color-purple-light: #7C3AED;
+  --color-purple-dark: #4C1D95;
+  --color-gold: #FACC15;
+  --color-gold-light: #FDE047;
+  --color-gold-dark: #EAB308;
+  --color-bg: #F5F1FC;
+  --color-bg-white: #FCFAFF;
+  --color-text-primary: #1E1233;
+  --color-text-secondary: #5B5470;
+
+  --font-monument: "Monumentt", sans-serif;
+  --font-monument-regular: "Monument Regular", sans-serif;
+  --font-monument-black: "Monument Black", sans-serif;
+  --font-monument-ext: "Monument Extended Regular", sans-serif;
+  --font-monument-ultra: "Monument Extended Ultra Bold", sans-serif;
+
+  --radius-card: 20px;
+  --radius-button: 30px;
+  --radius-pill: 50px;
+  --radius-full: 90px;
+}
+
+/* ===== Font Face Declarations ===== */
+@font-face {
+  font-family: "Monumentt";
+  font-weight: 300;
+  src: url("/fonts/PPMonumentExtended-Light-BF645465a264007.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Monument Regular";
+  font-weight: 400;
+  src: url("/fonts/PPMonumentExtended-Regular-BF645465a253250.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Monument Black";
+  font-weight: 500;
+  src: url("/fonts/PPMonumentExtended-Black-BF645465a1e687b.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Monument Extended Regular";
+  font-weight: 600;
+  src: url("/fonts/MonumentExtended-Regular.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Monument Extended Ultra Bold";
+  font-weight: 700;
+  src: url("/fonts/MonumentExtended-Ultrabold.otf") format("opentype");
+  font-display: swap;
+}
+
+/* ===== Base Styles ===== */
+body {
+  background-color: var(--color-bg);
+  font-family: var(--font-monument);
+  font-weight: 300;
+  padding: 10px 35px;
+}
+
+.hero-purple-tint {
+  filter: sepia(0.35) hue-rotate(228deg) saturate(1.15) brightness(0.98);
+}

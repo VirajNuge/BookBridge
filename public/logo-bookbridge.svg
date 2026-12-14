@@ -1,0 +1,39 @@
+<svg width="480" height="112" viewBox="0 0 480 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">BOOKBRIDGE logo</title>
+  <desc id="desc">Purple rounded badge with a white open book and a yellow bridge arch, followed by the BOOKBRIDGE wordmark with a yellow bridge underline.</desc>
+  <defs>
+    <linearGradient id="bbPurple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="bbYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDE047"/>
+      <stop offset="1" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Badge -->
+  <rect x="12" y="18" width="76" height="76" rx="22" fill="url(#bbPurple)"/>
+  <rect x="12" y="18" width="76" height="76" rx="22" fill="#FFFFFF" fill-opacity="0.06"/>
+
+  <!-- Open book -->
+  <path d="M28 50 L50 42 L50 74 L28 82 Z" fill="#FFFFFF" fill-opacity="0.97"/>
+  <path d="M72 50 L50 42 L50 74 L72 82 Z" fill="#FFFFFF" fill-opacity="0.70"/>
+  <path d="M50 42 V74" stroke="#4C1D95" stroke-opacity="0.30" stroke-width="2"/>
+
+  <!-- Bridge arch over the book -->
+  <path d="M30 48 Q50 32 70 48" stroke="url(#bbYellow)" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M33 48 V55 M50 40 V47 M67 48 V55" stroke="#FDE047" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Sparkle -->
+  <path d="M74 24 L76.6 30 L82.6 32.6 L76.6 35.2 L74 41.2 L71.4 35.2 L65.4 32.6 L71.4 30 Z" fill="url(#bbYellow)"/>
+
+  <!-- Wordmark -->
+  <g font-family="'Segoe UI', Montserrat, Poppins, sans-serif" font-weight="900" text-rendering="geometricPrecision">
+    <text x="106" y="72" font-size="42" fill="#4C1D95" letter-spacing="1">BOOK</text>
+    <text x="240" y="72" font-size="42" fill="#7C3AED" letter-spacing="1">BRIDGE</text>
+  </g>
+
+  <!-- Yellow bridge underline beneath BRIDGE -->
+  <path d="M242 86 Q316 68 390 86" stroke="url(#bbYellow)" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>
