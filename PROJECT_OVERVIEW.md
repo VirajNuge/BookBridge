@@ -875,7 +875,7 @@ PAYHERE_SANDBOX=true
 
 **Environment Variables:**
 ```
-GEMINI_API_KEY=AIzaSyA1GfTtzj6b3zrUbMSJHtIdOnX8d2JYp2o
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
 ### 4. MongoDB Atlas (Database)
@@ -889,7 +889,7 @@ GEMINI_API_KEY=AIzaSyA1GfTtzj6b3zrUbMSJHtIdOnX8d2JYp2o
 
 **Environment Variables:**
 ```
-MONGODB_URI=mongodb+srv://dumindu123:dumindu123@bookhavencluster.lbntmtf.mongodb.net/
+MONGODB_URI=your_mongodb_connection_string
 ```
 
 ### 5. NextAuth.js (Authentication)
